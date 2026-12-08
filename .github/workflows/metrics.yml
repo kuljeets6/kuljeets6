@@ -26,36 +26,10 @@ jobs:
           config_display: large
 
           # Header: avatar, joined, followers, repos, stargazers, contribution squares
-          base: header, activity, community, repositories, metadata
+          base: header, activity, community, repositories
           repositories_affiliations: owner
           repositories_skipped: Kuljeetsr/Kuljeetsr
 
           # 3D contribution calendar + streak
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-          # Coding habits (commits per hour / per day, language activity)
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
-
-          # Most used languages bar (includes private repos via token)
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_ignored: html, css
-          plugin_languages_details: percentage
-
-          # Lines added / removed
-          plugin_lines: yes
-
-          # PageSpeed scores for your company site
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://keystoneit.my
-          plugin_pagespeed_detailed: no
-
-          # "Mastered technologies" icon wall
-          plugin_topics: yes
-          plugin_topics_mode: icons
-          plugin_topics_limit: 0
+          plugin_isocalendar_duration: half-year
