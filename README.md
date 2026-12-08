@@ -39,48 +39,56 @@ I'm a **software engineer and founder** who builds systems that businesses actua
 
 ---
 
-## 🚀 Featured Work
+## 🚀 What I've Been Building & Learning
+
+> Most of my work is under confidentiality agreements, so here's the **technical takeaway** from each project instead of the details.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 Keystone Integrated Technologies
-Company platform for an IT and systems-integration business: services, solutions and client onboarding.
+### 🔐 Secure Records Platform
+*Full-stack web app · MY & SG*
 
-`JavaScript` `Cloudflare` · 🔗 [keystoneit.my](https://keystoneit.my)
+- Designing **role-based access control** and sharing for sensitive data
+- Data-protection basics under **PDPA**: encryption, consent, audit trails
+- End-to-end **TypeScript** with typed schemas from DB to UI
 
 </td>
 <td width="50%" valign="top">
 
-### 🕊️ Heaven Heritage
-A **family legacy vault** web app for Malaysia & Singapore. Families can securely keep and pass on records, memories and documents.
+### 🏢 Enterprise Systems
+*Java back ends & integrations*
 
-`TypeScript` `Next.js` `Full-stack`
+- Building maintainable **Java** services and APIs
+- Integrating legacy systems with modern web front ends
+- Data modelling and keeping transactional logic reliable
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🚗 ALT Car Wash
-Production website for a car-care business: service catalogue, booking-focused UX and local SEO.
+### 🌐 Business Web Platforms
+*Websites for SME clients*
 
-`HTML` `CSS` `SEO` · 🔗 [altwash.my](https://altwash.my)
+- **Core Web Vitals**, performance budgets and image optimisation
+- **Technical & local SEO**, structured data (JSON-LD)
+- Edge hosting on **Cloudflare** with fast, low-cost deploys
 
 </td>
 <td width="50%" valign="top">
 
-### ✈️ AeroLab
-R&D workspace where I experiment with software–hardware integration and new product ideas.
+### 🔌 Hardware & IoT R&D
+*Software meets the physical world*
 
-`R&D` `Hardware` `Prototyping`
+- Connecting devices and sensors to cloud dashboards
+- Rapid prototyping: from proof of concept to working demo
+- Designing for unreliable networks and real-world constraints
 
 </td>
 </tr>
 </table>
-
-> 🔒 Most client and product work lives in private repositories. Happy to walk through architecture and code on request.
 
 ---
 
