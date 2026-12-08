@@ -16,8 +16,10 @@ jobs:
     steps:
       - uses: lowlighter/metrics@latest
         with:
-          # Personal access token (classic, scopes: repo, read:user) saved as repo secret METRICS_TOKEN
-          token: ${{ secrets.METRICS_TOKEN }}
+          # Uses METRICS_TOKEN (personal token, sees private repos) if you add one later;
+          # otherwise falls back to the workflow's built-in token (public data only).
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          committer_token: ${{ github.token }}
           filename: metrics.svg
           template: classic
           config_timezone: Asia/Kuala_Lumpur
