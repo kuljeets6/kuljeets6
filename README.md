@@ -96,19 +96,19 @@ I'm a **software engineer and founder** who builds systems that businesses actua
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/iso/iso-commits-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/iso/iso-commits-light.svg" alt="3D commit calendar" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuljeets6/kuljeets6/main/iso/iso-commits-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kuljeets6/kuljeets6/main/iso/iso-commits-light.svg" alt="3D commit calendar" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/metrics.svg" alt="Kuljeet's GitHub metrics" width="100%" />
+  <img src="https://raw.githubusercontent.com/kuljeets6/kuljeets6/main/metrics.svg" alt="Kuljeet's GitHub metrics" width="100%" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/output/github-snake.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kuljeets6/kuljeets6/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kuljeets6/kuljeets6/output/github-snake.svg" alt="Contribution snake" />
   </picture>
 </p>
 
@@ -120,7 +120,7 @@ I partner with businesses on **custom software, enterprise integrations, website
 Reach out via [keystoneit.my](https://keystoneit.my).
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kuljeetsr&color=0ea5e9&style=flat-square&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=kuljeets6&color=0ea5e9&style=flat-square&label=Profile+Views" />
 </p>
 
 <p align="center">

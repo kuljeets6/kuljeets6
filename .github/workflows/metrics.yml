@@ -28,4 +28,4 @@ jobs:
           # Header: avatar, joined, followers, repos, stargazers, contribution squares
           base: header, activity, community, repositories
           repositories_affiliations: owner
-          repositories_skipped: Kuljeetsr/Kuljeetsr
+          repositories_skipped: kuljeets6/kuljeets6
