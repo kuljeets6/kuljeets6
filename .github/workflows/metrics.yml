@@ -29,7 +29,3 @@ jobs:
           base: header, activity, community, repositories
           repositories_affiliations: owner
           repositories_skipped: Kuljeetsr/Kuljeetsr
-
-          # 3D contribution calendar + streak
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year

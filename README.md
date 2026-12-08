@@ -95,6 +95,13 @@ I'm a **software engineer and founder** who builds systems that businesses actua
 ## 📊 GitHub Dashboard
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/iso/iso-commits-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/iso/iso-commits-light.svg" alt="3D commit calendar" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Kuljeetsr/Kuljeetsr/main/metrics.svg" alt="Kuljeet's GitHub metrics" width="100%" />
 </p>
 
