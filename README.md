@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://keystoneit.my"><img src="https://img.shields.io/badge/Website-keystoneit.my-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kuljeetsingh6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Based_in-Malaysia_🇲🇾-1E3A8A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open_to-Projects_%26_Collaboration-22C55E?style=for-the-badge" />
 </p>
@@ -117,7 +118,7 @@ I'm a **software engineer and founder** who builds systems that businesses actua
 ## 🤝 Let's Work Together
 
 I partner with businesses on **custom software, enterprise integrations, websites and IT infrastructure**.
-Reach out via [keystoneit.my](https://keystoneit.my).
+Reach out via [keystoneit.my](https://keystoneit.my) or connect with me on [LinkedIn](https://www.linkedin.com/in/kuljeetsingh6).
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kuljeets6&color=0ea5e9&style=flat-square&label=Profile+Views" />
