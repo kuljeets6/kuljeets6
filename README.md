@@ -39,10 +39,7 @@ My background is in Java and enterprise systems: APIs, data modelling, and conne
 
 Most client work is confidential, so the code stays private. This is what the work looks like from the outside.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="iso/iso-commits-dark.svg" />
-  <img src="iso/iso-commits-light.svg" alt="3D calendar of my commits, private ones included" width="100%" />
-</picture>
+<img src="iso/iso-commits-light.svg" alt="3D calendar of my commits, private ones included" width="100%" />
 
 <br>
 
