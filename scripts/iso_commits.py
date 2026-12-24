@@ -134,10 +134,10 @@ def shade(hex_, f):
 
 def render(theme):
     dark = theme == "dark"
-    bg, border = ("#0d1117", "#30363d") if dark else ("#ffffff", "#d0d7de")
-    text, muted, accent = ("#e6edf3", "#8b949e", "#3fb950") if dark else ("#24292f", "#57606a", "#1e6823")
-    empty = "#21262d" if dark else "#ebedf0"
-    levels = ["#d6e685", "#8cc665", "#44a340", "#1e6823"] if not dark else ["#0e4429", "#006d32", "#26a641", "#39d353"]
+    bg, border = ("#0d1117", "#30363d") if dark else ("#fbfaf6", "#e8e4d9")
+    text, muted, accent = ("#e6edf3", "#9198a1", "#e6edf3") if dark else ("#171614", "#5d5a54", "#171614")
+    empty = "#21262d" if dark else "#ece8dd"
+    levels = ["#c3cdf3", "#8c9fe6", "#5069d3", "#1f3fbf"] if not dark else ["#22306b", "#3349a0", "#4865d0", "#5f82ff"]
 
     def colour(c):
         if c == 0:
@@ -177,22 +177,22 @@ def render(theme):
     def stat(x, y, label, big, unit, sub, anchor):
         out.append(f'<text x="{x}" y="{y}" fill="{muted}" font-size="15" text-anchor="{anchor}">{label}</text>')
         if anchor == "end":
-            out.append(f'<text x="{x-150}" y="{y+44}" fill="{accent}" font-size="46" font-weight="700" text-anchor="end">{big}</text>')
+            out.append(f'<text x="{x-150}" y="{y+44}" fill="{accent}" font-size="46" font-weight="500" text-anchor="end">{big}</text>')
             out.append(f'<text x="{x-140}" y="{y+26}" fill="{text}" font-size="16">{unit}</text>')
             out.append(f'<text x="{x-140}" y="{y+46}" fill="{muted}" font-size="13">{sub}</text>')
         else:
-            out.append(f'<text x="{x}" y="{y+44}" fill="{accent}" font-size="46" font-weight="700">{big}</text>')
+            out.append(f'<text x="{x}" y="{y+44}" fill="{accent}" font-size="46" font-weight="500">{big}</text>')
             bx = x + 30 * len(str(big)) + 8
             out.append(f'<text x="{bx}" y="{y+26}" fill="{text}" font-size="16">{unit}</text>')
             out.append(f'<text x="{bx}" y="{y+46}" fill="{muted}" font-size="13">{sub}</text>')
 
     out.append(f'<text x="24" y="38" fill="{text}" font-size="18" font-weight="600">Commit activity</text>')
-    stat(W - 24, 70, "Total commits", f"{total:,}", "commits", f"{fmt(first)} — {fmt(today)}", "end")
+    stat(W - 24, 70, "Total commits", f"{total:,}", "commits", f"{fmt(first)} to {fmt(today)}", "end")
     stat(W - 24, 150, "Busiest day", busiest[1], "commits", fmt_y(busiest[0]), "end")
     stat(24, H - 160, "Longest streak", best[0], "days" if best[0] != 1 else "day",
-         f"{fmt(best[1])} — {fmt(best[2])}" if best[1] else "—", "start")
+         f"{fmt(best[1])} to {fmt(best[2])}" if best[1] else "—", "start")
     stat(24, H - 80, "Current streak", cur, "days" if cur != 1 else "day",
-         f"{fmt(cur_start)} — {fmt(cur_end)}" if cur else "Commit today to start one", "start")
+         f"{fmt(cur_start)} to {fmt(cur_end)}" if cur else "Commit today to start one", "start")
     out.append(f'<text x="{W-24}" y="{H-16}" fill="{muted}" font-size="11" text-anchor="end">'
                f'Updated {fmt_y(today)} · includes private commits</text>')
     out.append("</svg>")
