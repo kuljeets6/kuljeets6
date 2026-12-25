@@ -5,7 +5,7 @@
 I work inside your business, learn how it runs, then design and build the website, system or AI it needs. I’m the founder of [Keystone Integrated Technologies](https://keystoneit.my), a studio for businesses in Malaysia. When you hire Keystone, you get me.
 
 <p>
-  <a href="https://keystoneit.my/contact/"><img src="images/button-consultation.png" height="44" alt="Free consultation" /></a>&nbsp;&nbsp;<a href="https://keystoneit.my"><picture><source media="(prefers-color-scheme: dark)" srcset="images/button-website-dark.png" /><img src="images/button-website-light.png" height="44" alt="See the website" /></picture></a>
+  <a href="https://keystoneit.my/contact/"><img src="images/button-consultation.png" height="44" alt="Free consultation" /></a>&nbsp;&nbsp;<a href="https://keystoneit.my"><img src="images/button-website.png" height="44" alt="See the website" /></a>
 </p>
 
 ### How I work
