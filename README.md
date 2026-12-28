@@ -32,7 +32,7 @@ My background is in Java and enterprise systems: APIs, data modelling, and conne
 
 ### Free tools
 
-- [**Profile Maker**](https://keystoneit.my/resources/profile-maker/): fill in one form and download a company profile and a pitch deck, in English or Malay.
+- [**Pitchstone**](https://keystoneit.my/resources/pitchstone/): fill in one form and download a company profile and a pitch deck.
 - [**AI guide**](https://keystoneit.my/resources/ai-guide/): how to ask AI for what you need, in plain words.
 
 ### Lately
