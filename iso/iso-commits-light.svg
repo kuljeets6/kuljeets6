@@ -75,10 +75,10 @@
 <g><title>4 commits on Aug 22, 2026</title>
 <polygon points="211.8,225.3 226.3,233.7 211.8,242.0 197.4,233.7" fill="#8c9fe6"/>
 </g>
-<polygon points="235.5,243.5 249.9,251.9 249.9,234.3 235.5,225.9" fill="#4459b3"/>
-<polygon points="264.4,243.5 249.9,251.9 249.9,234.3 264.4,225.9" fill="#384993"/>
+<polygon points="235.5,243.5 249.9,251.9 249.9,234.3 235.5,225.9" fill="#7787c3"/>
+<polygon points="264.4,243.5 249.9,251.9 249.9,234.3 264.4,225.9" fill="#626fa1"/>
 <g><title>11 commits on Aug 28, 2026</title>
-<polygon points="249.9,217.6 264.4,225.9 249.9,234.3 235.5,225.9" fill="#5069d3"/>
+<polygon points="249.9,217.6 264.4,225.9 249.9,234.3 235.5,225.9" fill="#8c9fe6"/>
 </g>
 <g><title>0 commits on Sep 3, 2026</title>
 <polygon points="288.1,235.1 302.5,243.5 288.1,251.9 273.6,243.5" fill="#ece8dd"/>
@@ -591,16 +591,19 @@
 <g><title>58 commits on Dec 26, 2026</title>
 <polygon points="554.8,379.5 569.3,387.8 554.8,396.2 540.3,387.8" fill="#1f3fbf"/>
 </g>
-<polygon points="578.4,441.5 592.9,449.9 592.9,444.4 578.4,436.1" fill="#a5aece"/>
-<polygon points="607.4,441.5 592.9,449.9 592.9,444.4 607.4,436.1" fill="#888faa"/>
-<g><title>1 commit on Jan 1, 2027</title>
-<polygon points="592.9,427.7 607.4,436.1 592.9,444.4 578.4,436.1" fill="#c3cdf3"/>
+<polygon points="578.4,441.5 592.9,449.9 592.9,424.1 578.4,415.7" fill="#4459b3"/>
+<polygon points="607.4,441.5 592.9,449.9 592.9,424.1 607.4,415.7" fill="#384993"/>
+<g><title>20 commits on Jan 1, 2027</title>
+<polygon points="592.9,407.3 607.4,415.7 592.9,424.1 578.4,415.7" fill="#5069d3"/>
+</g>
+<g><title>0 commits on Jan 2, 2027</title>
+<polygon points="573.8,444.1 588.3,452.5 573.8,460.9 559.4,452.5" fill="#ece8dd"/>
 </g>
 <text x="24" y="38" fill="#171614" font-size="18" font-weight="600">Commit activity</text>
 <text x="876" y="70" fill="#5d5a54" font-size="15" text-anchor="end">Total commits</text>
-<text x="726" y="114" fill="#171614" font-size="46" font-weight="500" text-anchor="end">1,950</text>
+<text x="726" y="114" fill="#171614" font-size="46" font-weight="500" text-anchor="end">1,969</text>
 <text x="736" y="96" fill="#171614" font-size="16">commits</text>
-<text x="736" y="116" fill="#5d5a54" font-size="13">Aug 19 to Jan 1</text>
+<text x="736" y="116" fill="#5d5a54" font-size="13">Aug 19 to Jan 2</text>
 <text x="876" y="150" fill="#5d5a54" font-size="15" text-anchor="end">Busiest day</text>
 <text x="726" y="194" fill="#171614" font-size="46" font-weight="500" text-anchor="end">163</text>
 <text x="736" y="176" fill="#171614" font-size="16">commits</text>
@@ -613,5 +616,5 @@
 <text x="24" y="484" fill="#171614" font-size="46" font-weight="500">10</text>
 <text x="92" y="466" fill="#171614" font-size="16">days</text>
 <text x="92" y="486" fill="#5d5a54" font-size="13">Dec 23 to Jan 1</text>
-<text x="876" y="504" fill="#5d5a54" font-size="11" text-anchor="end">Updated Jan 1, 2027 · includes private commits</text>
+<text x="876" y="504" fill="#5d5a54" font-size="11" text-anchor="end">Updated Jan 2, 2027 · includes private commits</text>
 </svg>
